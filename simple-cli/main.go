@@ -2,9 +2,10 @@ package main
 
 import (
 	"fmt"
-	"simple-cli/helper"
 	"sync"
 	"time"
+
+	"github.com/RobsonSutton/go-projects/simple-cli/helper"
 )
 
 const conferenceTickets uint = 50
