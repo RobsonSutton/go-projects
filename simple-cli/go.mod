@@ -1,3 +1,3 @@
-module simple-cli
+module github.com/RobsonSutton/go-projects/simple-cli
 
-go 1.19
+go 1.23.2
